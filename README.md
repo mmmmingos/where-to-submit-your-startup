@@ -387,6 +387,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://saaslandingpage.com/">SaaS Landing Page</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.saaspa.ge/submit">SaaS Page</a></td><td>Yes</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://saasplace.io/submit/">SaaS Place</a></td><td>Yes</td><td nowrap>2026-10-14</td></tr>
+  <tr><td><a href="https://www.saasradar.fr/en/refer">SaaS Radar</a></td><td>Yes*</td><td nowrap>2026-11-29</td></tr>
   <tr><td><a href="https://saassurf.com/submit-a-product">SaaS Surf</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://saasaur.com/submit">SaaSaur</a></td><td>Yes*</td><td nowrap>2026-11-22</td></tr>
   <tr><td><a href="https://saasboard.app/">SaaSBoard</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
