@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1269 places** · 96 free · 626 free with a catch · 223 paid · 292 reported problems · last checked 1 Dec 2026
+**1275 places** · 96 free · 632 free with a catch · 223 paid · 292 reported problems · last checked 1 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -601,6 +601,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://ai.dreamthere.cn/site/submit">AI Dreamthere</a></td><td>Unknown</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://aidude.info/submit-your-tool">AI Dude</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://aieasy.life/submit">AI Easy</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://aifinderplus.com/submit">AI Finder Plus</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://ai-findr.com/submit">AI Findr</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://aifindy.com/contacto/publica-tu-ia-en-aifindy">AI Findy</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.aiforbusinesses.com/">AI for Businesses</a></td><td>Yes</td><td nowrap>2026-11-30</td></tr>
@@ -630,6 +631,8 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://aitogrow.com/">AI to Grow</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://aitoolboard.com/submit">AI Tool Board</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://aitoolcenter.com/submit">AI Tool Center</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
+  <tr><td><a href="https://www.aitooldiscovery.com/submit">AI Tool Discovery</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
+  <tr><td><a href="https://www.aitoolfinder.com/submit.php">Ai Tool Finder</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://www.aitoolhub.net/">AI Tool Hub</a></td><td>No</td><td nowrap>2026-11-22</td></tr>
   <tr><td><a href="https://www.aitoolnet.com/submit">AI Tool Net</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://aitoolselection.com/submit-tools/">AI Tool Selection</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
@@ -668,12 +671,14 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://aidirectory.website/">AIDirectory.website</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://aidirs.best/pricing">Aidirs</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://aier.im/submit">aier.im</a></td><td>Yes</td><td nowrap>2026-12-01</td></tr>
+  <tr><td><a href="https://www.aifinder.site/submit">AIFinder.site</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://aifindertools.com/submit/">AIFinderTools</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://aiforme.wiki/submit">aiforme.wiki</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.aigc.cn/submit">AIGC Navigation</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://aigclist.com/submit">AIGCLIST</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://aigo.tools/submit">AIGO.tools</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://aihunt.app/submit">AiHunt</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
+  <tr><td><a href="https://aiindex.tools/submit">AiIndex.tools</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://ailistify.com/">AIListify</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://aimatch.pro/list">AiMatchPro</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://aimonstr.com/">AIMonstr</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
@@ -703,6 +708,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://aitoolzi.com/submit">AIToolzi</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://aitoptools.com/claim-your-tool/">AITopTools</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://aitrendytools.com/submit-a-tool">AItrendytools</a></td><td>No</td><td nowrap>2026-12-01</td></tr>
+  <tr><td><a href="https://aitrovex.com/submit">AITroveX</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://aitrustlist.com/submit">AITrustList</a></td><td>Yes*</td><td nowrap>2026-11-24</td></tr>
   <tr><td><a href="https://aiwget.com/submit">AIWget</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.aixploria.com/en/">Aixploria</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
