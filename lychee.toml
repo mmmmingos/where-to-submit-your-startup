@@ -526,4 +526,13 @@ exclude = [
   # 2026-11-27: intentionally linked under Reported submission problems: AI Agents Verse answers Cloudflare's 525
   # (SSL handshake failed), on 2026-11-20 and 2026-11-27.
   '^https?://(www\.)?aiagentsverse\.com/',
+  # 2026-12-01: CI receives 429 from ListYourTool (on 2026-11-23 and 2026-11-30), while its submit page loaded in the browser
+  # the same day.
+  '^https?://(www\.)?listyourtool\.com/',
+  # 2026-12-01: intentionally linked under Reported submission problems: WisePickAI answers Cloudflare's 429 (Error 1027, plan
+  # limits reached), Prodpapa Vercel's 402 (deployment paused) and TenereTeam 403 (its submit page is gone), each on 2026-11-23
+  # and 2026-11-30. This does not mean the sites are healthy.
+  '^https?://(www\.)?wisepickai\.com/',
+  '^https?://(www\.)?prodpapa\.com/',
+  '^https?://(www\.)?tenereteam\.com/',
 ]
