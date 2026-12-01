@@ -535,4 +535,6 @@ exclude = [
   '^https?://(www\.)?wisepickai\.com/',
   '^https?://(www\.)?prodpapa\.com/',
   '^https?://(www\.)?tenereteam\.com/',
+  # 2026-12-02: CI receives 429 from DebutPin (rate limit), while its submit flow worked in the browser the same day (we listed).
+  '^https?://(www\.)?debutpin\.com/',
 ]
