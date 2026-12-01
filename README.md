@@ -394,6 +394,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://saascity.io/saascity?submit=1">SaaSCity</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://saasfame.com/submit">SaaSFame</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://saashammer.net/submit">SaaSHammer</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
+  <tr><td><a href="https://saashelf.com/submit">SaaShelf</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://www.saashub.com/services/submit">SaaSHub</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://saashunt.best/projects/submit">SaasHunt</a></td><td>Yes*</td><td nowrap>2026-11-24</td></tr>
   <tr><td><a href="https://saaslineup.com/submit/">SaaSLineup</a></td><td>Yes*</td><td nowrap>2026-11-20</td></tr>
