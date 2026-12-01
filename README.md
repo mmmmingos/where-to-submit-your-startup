@@ -1006,6 +1006,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://topai.tools/submit">TopAI.tools</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.topaitools4u.site/submit">TopAITools4U</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://topfreeaitools.com/">TopFreeAITools</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
+  <tr><td><a href="https://topmac.app/submit">TopMac</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://www.toptool.app/en/submit">TopTool</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://www.trendingaitools.com/submit-a-tool/">Trending AI Tools</a></td><td>No</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://trust-revenue.com/">Trust Revenue</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
