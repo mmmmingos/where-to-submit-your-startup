@@ -537,4 +537,9 @@ exclude = [
   '^https?://(www\.)?tenereteam\.com/',
   # 2026-12-02: CI receives 429 from DebutPin (rate limit), while its submit flow worked in the browser the same day (we listed).
   '^https?://(www\.)?debutpin\.com/',
+  # 2026-12-03: intentionally linked under Reported submission problems: First 100 Users has no address records, FoundersHub's
+  # domain isn't registered (both fail DNS) and Get Magic Tools answers 404 on every page, each on 2026-12-03.
+  '^https?://(www\.)?first100users\.com/',
+  '^https?://(www\.)?foundershub\.ai/',
+  '^https?://(www\.)?getmagictools\.com/',
 ]
