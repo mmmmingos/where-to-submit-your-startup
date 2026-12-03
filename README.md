@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1310 places** · 104 free · 649 free with a catch · 230 paid · 295 reported problems · last checked 3 Dec 2026
+**1311 places** · 104 free · 649 free with a catch · 231 paid · 295 reported problems · last checked 4 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -233,6 +233,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://huntscreens.com/submit">HuntScreens</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://huzzler.so/products/create">Huzzler</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://ideakiln.com/dashboard/submit-idea">Idea Kiln</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
+  <tr><td><a href="https://inlinkswetrust.com/submit">In Links We Trust</a></td><td>No</td><td nowrap>2026-12-04</td></tr>
   <tr><td><a href="https://index.dodopayments.com/submit">Index by Dodo Payments</a></td><td>Yes</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://www.indiedeveloper.org/submit/">Indie Developer</a></td><td>Yes*</td><td nowrap>2026-11-26</td></tr>
   <tr><td><a href="https://www.indiehackers.com/">Indie Hackers</a></td><td>Yes</td><td nowrap>2026-09-25</td></tr>
@@ -252,7 +253,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://indieshowcase.io/pricing">IndieShowcase</a></td><td>Yes*</td><td nowrap>2026-12-03</td></tr>
   <tr><td><a href="https://www.indietool.io/">IndieTool</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.indietools.app/">IndieTools</a></td><td>Yes</td><td nowrap>2026-10-25</td></tr>
-  <tr><td><a href="https://indihunt.in/">IndiHunt</a></td><td>Yes</td><td nowrap>2026-12-03</td></tr>
+  <tr><td><a href="https://indihunt.in/">IndiHunt</a></td><td>Yes</td><td nowrap>2026-12-04</td></tr>
   <tr><td><a href="https://app.innmind.com/register">InnMind</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.instantlaunch.xyz/submit">InstantLaunch.xyz</a></td><td>Yes*</td><td nowrap>2026-11-26</td></tr>
   <tr><td><a href="https://internetisbeautiful.com/">Internet Is Beautiful</a></td><td>Yes*</td><td nowrap>2026-11-23</td></tr>
@@ -587,7 +588,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://wonderlaunch.app/submit">WonderLaunch</a></td><td>Yes*</td><td nowrap>2026-11-30</td></tr>
   <tr><td><a href="https://xinquji.com/submit">Xinquji</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
   <tr><td><a href="https://yo.directory/pricing">Yo.directory</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
-  <tr><td><a href="https://www.zjnav.com/tougao">Zjnav</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
+  <tr><td><a href="https://www.zjnav.com/tougao">Zjnav</a></td><td>Yes*</td><td nowrap>2026-12-04</td></tr>
   <tr><td><a href="https://zumvu.com/">Zumvu</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
 </tbody>
 </table>
@@ -1045,7 +1046,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://business.trustpilot.com/signup">Trustpilot</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.trustradius.com/">TrustRadius</a></td><td>Unknown</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://trustroas.com/">TrustROAS</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
-  <tr><td><a href="https://tulimoa.com/submit/new">Tulimoa</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://tulimoa.com/submit/new">Tulimoa</a></td><td>Yes*</td><td nowrap>2026-12-04</td></tr>
   <tr><td><a href="https://turbo0.com/submit">Turbo0</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://tyy.ai/submit/">tyy.ai</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://vantaige.io/list-your-ai-tool">Vantaige</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
