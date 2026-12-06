@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1334 places** · 107 free · 660 free with a catch · 235 paid · 300 reported problems · last checked 6 Dec 2026
+**1333 places** · 107 free · 660 free with a catch · 234 paid · 300 reported problems · last checked 6 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -356,8 +356,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://newsaasly.com/pricing">New SaaSly</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://newtool.site/submit">NewTool</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
   <tr><td><a href="https://nextbigproduct.com/list-fast">Next Big Product</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
-  <tr><td><a href="https://submit.nextbigwhat.com/">Next Big What</a></td><td>No</td><td nowrap>2026-09-25</td></tr>
-  <tr><td><a href="https://submit.nextbigwhat.com/">NextBigWhat</a></td><td>No</td><td nowrap>2026-12-06</td></tr>
+  <tr><td><a href="https://submit.nextbigwhat.com/">Next Big What</a></td><td>No</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://www.nxgntools.com/">NextGen Tools</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://nicklaunches.com/submit">Nick Launches</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.nocodefounders.com/list-your-tool">No Code Founders</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
