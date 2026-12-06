@@ -542,4 +542,9 @@ exclude = [
   '^https?://(www\.)?first100users\.com/',
   '^https?://(www\.)?foundershub\.ai/',
   '^https?://(www\.)?getmagictools\.com/',
+  # 2026-12-06: intentionally linked under Reported submission problems: Liiinks' domain does not resolve, Product Launch
+  # answers Vercel's 402 (deployment paused) and LaunchYourGem 503 (deployment paused since 2026-12-02), each on 2026-12-06.
+  '^https?://(www\.)?liiinks\.net/',
+  '^https?://(www\.)?productlaunch\.com\.br/',
+  '^https?://(www\.)?launchyourgem\.com/',
 ]
