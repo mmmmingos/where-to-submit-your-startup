@@ -547,4 +547,15 @@ exclude = [
   '^https?://(www\.)?liiinks\.net/',
   '^https?://(www\.)?productlaunch\.com\.br/',
   '^https?://(www\.)?launchyourgem\.com/',
+  # 2026-12-07: intentionally linked under Reported submission problems: DataLook.io's submit page returns 404 (2026-11-30 and
+  # 2026-12-07), Saasgrave Launches answers Vercel's 402 (deployment paused, 2026-12-07), Soverin AI answers Vercel's 402
+  # (DEPLOYMENT_DISABLED) and SimilarSiteSearch 403 to scripts. This does not mean the sites are healthy.
+  '^https?://(www\.)?datalook\.io/',
+  '^https?://ls\.saasgrave\.org/',
+  '^https?://(www\.)?soverin\.ai/',
+  '^https?://(www\.)?similarsitesearch\.com/',
+  # 2026-12-07: CI receives 403 from StartupHub.ai and 429 from Rank Anything (rate limit), while both loaded in the browser
+  # the same day (we tried both).
+  '^https?://(www\.)?startuphub\.ai/',
+  '^https?://(www\.)?rankanything\.online/',
 ]
