@@ -449,7 +449,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://shipyardhq.dev/member/products/add">Shipyard HQ</a></td><td>Yes</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://shipybara.com/projects/submit">Shipybara</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://shipycorn.com/projects/submit">Shipycorn</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
-  <tr><td><a href="https://shortlistsaas.com/for-founders">Shortlist SaaS</a></td><td>Yes</td><td nowrap>2026-12-06</td></tr>
+  <tr><td><a href="https://shortlistsaas.com/for-founders?ref=wheretosubmit">Shortlist SaaS</a></td><td>Yes</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://showmeyoursaas.com/submit/">ShowMeYourSaaS</a></td><td>Yes*</td><td nowrap>2026-11-25</td></tr>
   <tr><td><a href="https://www.showmysites.com/my-websites/create/">ShowMySites</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.sideprojectors.com/submit/type">Side Projectors</a></td><td>Yes</td><td nowrap>2026-10-03</td></tr>
