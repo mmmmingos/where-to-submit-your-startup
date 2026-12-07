@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1348 places** · 111 free · 665 free with a catch · 238 paid · 302 reported problems · last checked 7 Dec 2026
+**1355 places** · 111 free · 672 free with a catch · 238 paid · 302 reported problems · last checked 7 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -114,6 +114,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.brownbook.net/add-business">Brownbook</a></td><td>Yes</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://browse.fyi/submit">Browse.fyi</a></td><td>Yes</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://directory.project-bs.com/submit">BSDirectory</a></td><td>Yes*</td><td nowrap>2026-11-23</td></tr>
+  <tr><td><a href="https://www.builderoom.com/en/submit">Builderoom</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://buildhop.io/app/create">BuildHop</a></td><td>Yes</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://buildlist.io/">Buildlist</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://buildrship.xyz/pricing">Buildrship</a></td><td>Yes*</td><td nowrap>2026-12-02</td></tr>
@@ -286,7 +287,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://launchboosts.com/submit">LaunchBoosts</a></td><td>Yes</td><td nowrap>2026-11-25</td></tr>
   <tr><td><a href="https://launchbuck.com/submit">LaunchBuck</a></td><td>Yes*</td><td nowrap>2026-11-27</td></tr>
   <tr><td><a href="https://launchbuff.com/submit">LaunchBuff</a></td><td>Yes*</td><td nowrap>2026-11-07</td></tr>
-  <tr><td><a href="https://launchdog.dev/">Launchdog</a></td><td>Yes*</td><td nowrap>2026-11-27</td></tr>
+  <tr><td><a href="https://launchdog.dev/">Launchdog</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://launchedink.com/submit/">LaunchedInk</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://launches.app/">launches</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://launchgp.io/app/products/new">LaunchGP</a></td><td>Yes*</td><td nowrap>2026-11-30</td></tr>
@@ -315,7 +316,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.launchvoid.com/submit">LaunchVoid</a></td><td>Yes*</td><td nowrap>2026-11-26</td></tr>
   <tr><td><a href="https://launchwren.com/submit">LaunchWren</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://launchy.tools/submit">Launchy</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
-  <tr><td><a href="https://launchype.com/submit">LauncHype</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
+  <tr><td><a href="https://launchype.com/submit">LauncHype</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://launchzone.co/dashboard/submit">LaunchZone</a></td><td>Yes*</td><td nowrap>2026-11-29</td></tr>
   <tr><td><a href="https://lddir.com/">LD Directory</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://leanvibe.io/submit">LeanVibe</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
@@ -387,6 +388,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.probusinessdirectory.com/business/submit">Pro Business Directory</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://prolaunch.net/projects/submit">Pro Launch</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.prolinkdir.com/submit-a-listing/">Pro Link Directory</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://producthot.com/submit">Product Hot</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://www.productinspire.com/register">Product Inspire</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.productlaunchify.com/dashboard">Product Launchify</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://productwatch.io/">Product Watch</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
@@ -444,17 +446,21 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://saasterminal.com/submit">SaaSTerminal</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://saastool.site/submit">SaaSTool</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://www.saasuji.com/">saasuji</a></td><td>Yes</td><td nowrap>2026-12-07</td></tr>
+  <tr><td><a href="https://sameproduct.com/submit">Same Product</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://scoutforge.net/app-register">ScoutForge</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://www.scrolllaunch.com/">ScrollLaunch</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://seailife.com/">Seailife</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://tally.so/r/wd90Pd">Seesaw</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://sellwithboost.com/submit">Sell With Boost</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://semilaunch.com/submit">SemiLaunch</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.sevenseek.com/">SevenSeek</a></td><td>No</td><td nowrap>2026-12-07</td></tr>
+  <tr><td><a href="https://sharefast.co/submit">Share Fast</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://www.shno.co/">Ship with No-Code</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://shipboard.live/">Shipboard</a></td><td>Yes</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://shipboost.io/submit">ShipBoost</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.shipitsoon.com/">Shipitsoon</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://www.shipnlaunch.com/submit">ShipNLaunch</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
+  <tr><td><a href="https://shipstry.com/submit">Shipstry</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://shipthing.com/projects/submit">ShipThing</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://shipyardhq.dev/member/products/add">Shipyard HQ</a></td><td>Yes</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://shipybara.com/projects/submit">Shipybara</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
@@ -474,6 +480,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://sourceforge.net/software/vendors/new?site_change=sf&origin=sd">Slashdot</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://smollaunch.com/">Smol Launch</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.snapmunk.com/submit-your-startup/">SnapMunk</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://soproduct.com/submit">So Product</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://softwareontheweb.com/add-product">Software on the Web</a></td><td>Yes*</td><td nowrap>2026-11-20</td></tr>
   <tr><td><a href="https://sololaunches.com/">Solo Launches</a></td><td>No</td><td nowrap>2026-11-07</td></tr>
   <tr><td><a href="https://somuch.com/submit-links/">SoMuch</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
