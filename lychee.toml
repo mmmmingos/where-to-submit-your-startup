@@ -565,4 +565,14 @@ exclude = [
   '^https?://(www\.)?chataiapps\.com/',
   '^https?://(www\.)?mavtools\.com/',
   '^https?://(www\.)?lineofsites\.com/',
+  # 2026-12-08: CI receives 403 from CollectAI and Theaihunter, while both loaded in the browser the same day (we tried both).
+  '^https?://(www\.)?collectai\.tools/',
+  '^https?://(www\.)?theaihunter\.com/',
+  # 2026-12-08: intentionally linked under Reported submission problems: Tools Roller answers Cloudflare 525, TrustViews'
+  # domain has expired (TLS fails), Uneed Directories answers 404 on every page, and Top Click (no way to add a product)
+  # answers CI with 429. This does not mean the sites are healthy.
+  '^https?://(www\.)?toolsroller\.com/',
+  '^https?://(www\.)?trustviews\.io/',
+  '^https?://(www\.)?uneed-directories\.com/',
+  '^https?://(www\.)?topclick\.app/',
 ]
