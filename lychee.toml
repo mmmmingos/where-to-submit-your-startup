@@ -558,4 +558,11 @@ exclude = [
   # the same day (we tried both).
   '^https?://(www\.)?startuphub\.ai/',
   '^https?://(www\.)?rankanything\.online/',
+  # 2026-12-07 (manual run): intentionally linked under Reported submission problems: AI Super Smart's directory page and
+  # ChatAIApps return 404, MavTools' homepage answers Cloudflare 525 (the site retired its listings, 410 since 2026-11-23) and
+  # Line of Sites answers 429 (it became a news feed, 2026-12-06). This does not mean the sites are healthy.
+  '^https?://(www\.)?aisupersmart\.com/',
+  '^https?://(www\.)?chataiapps\.com/',
+  '^https?://(www\.)?mavtools\.com/',
+  '^https?://(www\.)?lineofsites\.com/',
 ]
