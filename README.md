@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1375 places** · 114 free · 681 free with a catch · 241 paid · 307 reported problems · last checked 8 Dec 2026
+**1376 places** · 114 free · 682 free with a catch · 241 paid · 307 reported problems · last checked 8 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -533,6 +533,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://submitmysaas.com/projects/submit">SubmitMySaas</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://submityourstartup.now/submit">SubmitYourStartup.now</a></td><td>Yes*</td><td nowrap>2026-11-29</td></tr>
   <tr><td><a href="https://sumodir.com/submit">SumoDir</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://supalaun.ch/projects/submit">Supa Launch</a></td><td>Yes*</td><td nowrap>2026-12-08</td></tr>
   <tr><td><a href="https://www.superlaun.ch/">Super Launch</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://superbcrew.com/your-voice/">Superb Crew</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://superlaunchlist.com/submit">SuperLaunchList</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
