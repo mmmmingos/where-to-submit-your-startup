@@ -43,6 +43,8 @@ In Claude, ChatGPT, and other chat apps, add the free [MCP server](https://submi
 
 ## Directories & submission services
 
+- [LaunchFilter](https://launchfilter.com) - Audited database of 766 startup directories with 6-month traffic trends and badge-trap checks.
+
 Directories, launch sites, company profiles, review sites, and submission services, A to Z. Free?: **Yes** free · **Yes\*** free with a catch (a badge on your site, a long queue, a gate on who can apply, or a paid skip) · **No** paid only · **Unknown** not confirmed yet.
 
 <table>
