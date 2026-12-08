@@ -575,4 +575,7 @@ exclude = [
   '^https?://(www\.)?trustviews\.io/',
   '^https?://(www\.)?uneed-directories\.com/',
   '^https?://(www\.)?topclick\.app/',
+  # 2026-12-09: intentionally linked under Reported submission problems: Human or Not's homepage answers Webflow's
+  # own 404 page in a browser and to CI. This does not mean the site is healthy.
+  '^https?://(www\.)?humanornot\.co/',
 ]
