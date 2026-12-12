@@ -584,4 +584,9 @@ exclude = [
   # 2026-12-12: intentionally linked under Reported submission problems: Spiff.store's domain registration has expired
   # (TLS fails for CI; a browser sees a registrar's expired-domain page). This does not mean the site is healthy.
   '^https?://(www\.)?spiff\.store/',
+  # 2026-12-12: CI receives 403 from Add-Page, Bizmaker and Tech in Asia on this PR's link check, while each submission
+  # route loaded in the browser the same day (we completed Add-Page and RealRank; opened Bizmaker and Tech in Asia).
+  '^https?://(www\.)?add-page\.com/siteadd/add_0_0\.php$',
+  '^https?://(www\.)?bizmaker\.org/checkout/1$',
+  '^https?://(www\.)?techinasia\.com/companies$',
 ]

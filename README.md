@@ -62,7 +62,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.abilogic.com/add-url/">AbiLogic</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.activesearchresults.com/addwebsite.php">Active Search Results</a></td><td>Yes</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://actuallygoodtools.com/submit">Actually Good Tools</a></td><td>Yes</td><td nowrap>2026-11-24</td></tr>
-  <tr><td><a href="https://add-page.com/siteadd/add_0_0.php">Add-Page</a></td><td>Yes</td><td nowrap>2026-12-12</td></tr>
+  <tr><td><a href="https://www.add-page.com/siteadd/add_0_0.php">Add-Page</a></td><td>Yes</td><td nowrap>2026-12-12</td></tr>
   <tr><td><a href="https://admiretheweb.com/submit/">Admire The Web</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://thataicollection.com/submit/">AI Collection</a></td><td>No</td><td nowrap>2026-09-24</td></tr>
   <tr><td><a href="https://www.aidirectori.es/">AI Directories</a></td><td>Yes*</td><td nowrap>2026-11-24</td></tr>
@@ -424,7 +424,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://rankcert.com/home/products/new">RankCert</a></td><td>Yes*</td><td nowrap>2026-11-20</td></tr>
   <tr><td><a href="https://rankdirs.com/">RankDirs</a></td><td>Yes</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://rankinpublic.xyz/launch">RankInPublic.xyz</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
-  <tr><td><a href="https://realrank.lol/submit">RealRank</a></td><td>Yes</td><td nowrap>2026-12-12</td></tr>
+  <tr><td><a href="https://www.realrank.lol/submit">RealRank</a></td><td>Yes</td><td nowrap>2026-12-12</td></tr>
   <tr><td><a href="https://recent.design/">Recent</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://resource.fyi/">Resource.fyi</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://resourceshunt.com/submit">ResourcesHunt</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
