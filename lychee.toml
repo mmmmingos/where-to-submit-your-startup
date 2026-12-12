@@ -578,4 +578,10 @@ exclude = [
   # 2026-12-09: intentionally linked under Reported submission problems: Human or Not's homepage answers Webflow's
   # own 404 page in a browser and to CI. This does not mean the site is healthy.
   '^https?://(www\.)?humanornot\.co/',
+  # 2026-12-12: CI receives 403 from Digitool (weekly link check, 2026-11-30 and 2026-12-07), while its submit page loads
+  # in a browser (checked 2026-12-12; we submitted there on 2026-10-25).
+  '^https?://(www\.)?digitool\.co/',
+  # 2026-12-12: intentionally linked under Reported submission problems: Spiff.store's domain registration has expired
+  # (TLS fails for CI; a browser sees a registrar's expired-domain page). This does not mean the site is healthy.
+  '^https?://(www\.)?spiff\.store/',
 ]
