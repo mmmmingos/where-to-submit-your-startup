@@ -844,6 +844,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://www.content-and-marketing.com/submit-a-tool/">Content &amp; Marketing</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.craked.dev/products">craked.dev</a></td><td>Unknown</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://creati.ai/submit-ai/submit-your-ai/">Creati.ai</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
+  <tr><td><a href="https://creditable.vc/apply">Creditable</a></td><td>Yes*</td><td nowrap>2026-12-13</td></tr>
   <tr><td><a href="https://www.crowdreviews.com/">CrowdReviews</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://vendor.crozdesk.com/user/signup">CrozDesk</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://curateclick.com/submit?package=free">CurateClick</a></td><td>Yes*</td><td nowrap>2026-11-20</td></tr>
