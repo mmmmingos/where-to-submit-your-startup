@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1413 places** · 128 free · 697 free with a catch · 244 paid · 311 reported problems · last checked 14 Dec 2026
+**1413 places** · 125 free · 700 free with a catch · 244 paid · 311 reported problems · last checked 14 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -268,7 +268,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://inventlist.com/submit">Invent List</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.itslaunchday.com/submit-product">It's LaunchDay</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.jasminedirectory.com/">Jasmine Directory</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
-  <tr><td><a href="https://www.jayde.com/submit.html">Jayde</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
+  <tr><td><a href="https://www.jayde.com/submit.html">Jayde</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://www.joinly.xyz/submit-startup">Joinly</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://junkstartups.com/submit">JunkStartups</a></td><td>Yes</td><td nowrap>2026-11-07</td></tr>
   <tr><td><a href="https://justhunt.co/submit">JustHunt</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
@@ -610,7 +610,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://versily.com/start/product">Versily</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.verysaas.io/contact">VerySaaS</a></td><td>Yes</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://www.vibblelaunch.com/submit">VibbleLaunch</a></td><td>Yes</td><td nowrap>2026-11-24</td></tr>
-  <tr><td><a href="https://viberank.dev/">VibeRank</a></td><td>Yes</td><td nowrap>2026-11-07</td></tr>
+  <tr><td><a href="https://viberank.dev/">VibeRank</a></td><td>Yes*</td><td nowrap>2026-11-07</td></tr>
   <tr><td><a href="https://viesearch.com/submit">Viesearch</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://myviralbucket.com/">Viral Bucket</a></td><td>Yes</td><td nowrap>2026-12-08</td></tr>
   <tr><td><a href="https://www.viralmarketinglab.com/">Viral Marketing Lab</a></td><td>No</td><td nowrap>2026-11-25</td></tr>
@@ -912,7 +912,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://glama.ai/mcp/connectors">Glama MCP Connectors</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.gptacademy.co/submit">GPT Academy</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://gpt3demo.com/partner/request">GPT3 Demo</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
-  <tr><td><a href="https://gpt4demo.com/">GPT4Demo</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
+  <tr><td><a href="https://gpt4demo.com/">GPT4Demo</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://www.gptdemo.net/gpt/add-tool?lg=en">GptDemo.net</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.grabon.in/indulge/ai-tools/">GrabOn AI Directory</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://griv.io/community/create">Griv</a></td><td>Unknown</td><td nowrap>2026-12-14</td></tr>
