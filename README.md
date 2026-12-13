@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1412 places** · 128 free · 697 free with a catch · 244 paid · 310 reported problems · last checked 14 Dec 2026
+**1412 places** · 128 free · 696 free with a catch · 244 paid · 311 reported problems · last checked 14 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -340,7 +340,6 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://listyouridea.com/pricing">ListYourIdea</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://llmstxt.site/submit">llmstxt.site</a></td><td>Yes*</td><td nowrap>2026-12-09</td></tr>
   <tr><td><a href="https://madelaunch.com/submit">MadeLaunch</a></td><td>Yes</td><td nowrap>2026-10-25</td></tr>
-  <tr><td><a href="https://www.madewithstack.com/submit">MadeWithStack</a></td><td>Yes*</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://maidensail.com/submit/basics">Maidensail</a></td><td>No</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://make.rs/">Make.rs</a></td><td>Yes</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.makermove.com/promote">Maker Move</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
@@ -1352,6 +1351,7 @@ Dead sites, broken forms, and communities closed to promotion, so you can skip t
   <tr><td><a href="https://liveapps.ai/">Live Apps</a></td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://hao.logosc.cn/">Logosc AI</a></td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://app.loopinput.com/">Loop</a></td><td nowrap>2026-09-29</td></tr>
+  <tr><td><a href="https://www.madewithstack.com/submit">MadeWithStack</a></td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://getmakerlog.com/">Makerlog</a></td><td nowrap>2026-10-03</td></tr>
   <tr><td><a href="https://makerthrive.com/">MakerThrive</a></td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://mangoai.co/">Mango AI</a></td><td nowrap>2026-11-06</td></tr>
