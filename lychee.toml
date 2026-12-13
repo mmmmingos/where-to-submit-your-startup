@@ -586,8 +586,8 @@ exclude = [
   '^https?://(www\.)?spiff\.store/',
   # 2026-12-14: intentionally linked under Reported submission problems: aier.im no longer resolves (NXDOMAIN in a
   # browser and from public resolvers). This does not mean the site is healthy.
-  '^https?://(www.)?aier.im/',
+  '^https?://(www\.)?aier\.im/',
   # 2026-12-14: intentionally linked under Reported submission problems: MadeWithStack answers HTTP 503 (Netlify paused
   # the site for its usage limits) in a browser and to CI. This does not mean the site is healthy.
-  '^https?://(www.)?madewithstack.com/',
+  '^https?://(www\.)?madewithstack\.com/',
 ]
