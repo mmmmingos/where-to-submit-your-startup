@@ -240,7 +240,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://huntstartup.com/submit">Hunt Startup</a></td><td>Yes*</td><td nowrap>2026-11-26</td></tr>
   <tr><td><a href="https://hunt0.com/submit">Hunt0</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://huntscreens.com/submit">HuntScreens</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
-  <tr><td><a href="https://huzzler.so/products/create">Huzzler</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://huzzler.so/products/create">Huzzler</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://ideakiln.com/dashboard/submit-idea">Idea Kiln</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://inlinkswetrust.com/submit">In Links We Trust</a></td><td>No</td><td nowrap>2026-12-04</td></tr>
   <tr><td><a href="https://index.dodopayments.com/submit">Index by Dodo Payments</a></td><td>Yes</td><td nowrap>2026-11-28</td></tr>
@@ -339,7 +339,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://linksalad.me/projects/submit">LinkSalad</a></td><td>No</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://www.linkvertex.com/submit-a-link/">LinkVertex</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.listbulb.com/submit">ListBulb</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
-  <tr><td><a href="https://listmaro.com/submit">Listmaro</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
+  <tr><td><a href="https://listmaro.com/submit">Listmaro</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://listpitch.com/submit">ListPitch</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://listyouridea.com/pricing">ListYourIdea</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://llmstxt.info/submit">llmstxt.info</a></td><td>Yes*</td><td nowrap>2026-12-15</td></tr>
@@ -388,7 +388,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.oribisoft.com/submit">Oribisoft</a></td><td>Yes*</td><td nowrap>2026-11-21</td></tr>
   <tr><td><a href="https://orpetron.com/submit-site/?plan=free">Orpetron</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://outbid.lol/">Outbid</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
-  <tr><td><a href="https://outclimbed.com/free-enter">Outclimbed</a></td><td>Yes*</td><td nowrap>2026-11-25</td></tr>
+  <tr><td><a href="https://outclimbed.com/free-enter">Outclimbed</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://owwly.com/">Owwly</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.pavelaunch.com/">PaveLaunch</a></td><td>Yes*</td><td nowrap>2026-11-22</td></tr>
   <tr><td><a href="https://peeklaunch.com/pricing">PeekLaunch</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
@@ -945,7 +945,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://idanhe.com/submit/">idanhe.com</a></td><td>Yes</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://tally.so/r/w2poXD">Inc42</a></td><td>Yes*</td><td nowrap>2026-09-26</td></tr>
   <tr><td><a href="https://indapp.io/en/submit-app/">IndApp</a></td><td>Yes*</td><td nowrap>2026-12-15</td></tr>
-  <tr><td><a href="https://indexof.ai/submit">IndexOf.AI</a></td><td>Yes*</td><td nowrap>2026-12-03</td></tr>
+  <tr><td><a href="https://indexof.ai/submit">IndexOf.AI</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://indiehustles.com/submit">IndieHustles</a></td><td>Yes*</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://infrabase.ai/submit">Infrabase</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.insidr.ai/submit-tools/">Insidr AI Directory</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
