@@ -590,4 +590,7 @@ exclude = [
   # 2026-12-14: intentionally linked under Reported submission problems: MadeWithStack answers HTTP 503 (Netlify paused
   # the site for its usage limits) in a browser and to CI. This does not mean the site is healthy.
   '^https?://(www\.)?madewithstack\.com/',
+  # 2026-12-16: intentionally linked under Reported submission problems: the HTTPS certificate for www.ai-tab.cn expired on
+  # 2026-01-26 (browsers refuse it) and ai-tab.cn without www times out. This does not mean the site is healthy.
+  '^https?://(www\.)?ai-tab\.cn/',
 ]
