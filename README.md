@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1434 places** · 135 free · 711 free with a catch · 244 paid · 311 reported problems · last checked 16 Dec 2026
+**1447 places** · 139 free · 717 free with a catch · 246 paid · 312 reported problems · last checked 16 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -53,7 +53,9 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.01webdirectory.com/submitguide.aspx">01WebDirectory</a></td><td>No</td><td nowrap>2026-11-30</td></tr>
   <tr><td><a href="https://1000.tools/my/tools/create">1000.tools</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://app.10words.io/submit">10words</a></td><td>Yes*</td><td nowrap>2026-09-25</td></tr>
+  <tr><td><a href="https://21st.tools/submit">21st Tools</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://www.247webdirectory.com/submit">247WebDirectory</a></td><td>Yes*</td><td nowrap>2026-11-23</td></tr>
+  <tr><td><a href="https://500.tools/submit">500.tools</a></td><td>No</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://600.tools/submit">600.tools</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.9sites.net/addurl.php">9 Sites</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://www.a1.gallery/submit">A1 Gallery</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
@@ -111,6 +113,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://bowora.com/">Bowora</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://bricklaun.ch/submit">Brick Launch</a></td><td>Yes*</td><td nowrap>2026-11-24</td></tr>
   <tr><td><a href="https://www.brightlinksdirectory.com/submit-a-listing/">Bright Links Directory</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://brivoy.com/product/submit">Brivoy</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://bro.directory/products/submit">BRO Directory</a></td><td>No</td><td nowrap>2026-12-02</td></tr>
   <tr><td><a href="https://www.brownbook.net/add-business">Brownbook</a></td><td>Yes</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://browse.fyi/submit">Browse.fyi</a></td><td>Yes</td><td nowrap>2026-11-23</td></tr>
@@ -222,6 +225,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://foundertools.ai/tools/submit">FounderTools Directory</a></td><td>No</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://www.foundrlist.com/submit">Foundrlist</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://link.fountn.design/submit">Fountn</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://freeinstead.app/submit/">Free Instead</a></td><td>Yes</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://freestartupdirectories.com/submit-tool">Free Startup Directories</a></td><td>Yes</td><td nowrap>2026-11-24</td></tr>
   <tr><td><a href="https://frogdr.com/pricing">FrogDR</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://sell.g2.com/create-a-profile">G2</a></td><td>Yes*</td><td nowrap>2026-09-28</td></tr>
@@ -252,6 +256,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://indiepa.ge/">Indie Page</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://indie-builds.com/submit">Indie-Builds</a></td><td>Yes</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://indie.deals/pricing">Indie.Deals</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
+  <tr><td><a href="https://indieascent.com/join">IndieAscent</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://www.indiehacker.tools/list-indie-tool">Indiehacker Tools</a></td><td>Yes</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://indiehackerstacks.com/">IndieHackerStacks</a></td><td>Yes</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://indiehub.best/submit">IndieHub</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
@@ -339,6 +344,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://linksalad.me/projects/submit">LinkSalad</a></td><td>No</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://www.linkvertex.com/submit-a-link/">LinkVertex</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.listbulb.com/submit">ListBulb</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
+  <tr><td><a href="https://listicle.fulinlabs.com/submit">Listicle</a></td><td>Yes</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://listmaro.com/submit">Listmaro</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://listpitch.com/submit">ListPitch</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://listyouridea.com/pricing">ListYourIdea</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
@@ -486,6 +492,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://shipybara.com/projects/submit">Shipybara</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://shipycorn.com/projects/submit">Shipycorn</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://shortlistsaas.com/for-founders">Shortlist SaaS</a></td><td>Yes</td><td nowrap>2026-12-06</td></tr>
+  <tr><td><a href="https://showbuild.co/">ShowBuild</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://showmeyoursaas.com/submit/">ShowMeYourSaaS</a></td><td>Yes*</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://www.showmysites.com/my-websites/create/">ShowMySites</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.sideprojectors.com/submit/type">Side Projectors</a></td><td>Yes</td><td nowrap>2026-10-03</td></tr>
@@ -635,6 +642,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.webdesign-inspiration.com/web-design-site/submit">Webdesign Inspiration</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://webrazzi.com/en/startup-form">Webrazzi</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://www.websitehunt.co/">Website Hunt</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://www.website.show/submit">website.show</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://webspot.app/submit">Webspot</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.weekhack.com/launches/submit">WeekHack</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
   <tr><td><a href="https://weeklylaunches.com/">Weekly Launches</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
@@ -797,11 +805,13 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://aitools.fyi/submit">aitools.fyi</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://aitools.sh/submit-a-tool/">AITools.sh</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://aitoolscapital.com/submit-tool/">AIToolsCapital</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://aitoolsclub.com/submit/">aitoolsclub</a></td><td>Yes</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://aitoolshunt.com/submit-ai-tool/">AIToolsHunt</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://aitoolsobserver.com/submit/add-url/">AiToolsObserver</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://aitoolswiki.com/submit-tool">AiToolsWiki</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://aitoolzi.com/submit">AIToolzi</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://aitop-tools.com/submit">aitop-tools.com</a></td><td>Yes*</td><td nowrap>2026-12-09</td></tr>
+  <tr><td><a href="https://www.aitop100.cn/">AITOP100</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://aitoptools.com/claim-your-tool/">AITopTools</a></td><td>No</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://aitrendytools.com/submit-a-tool">AItrendytools</a></td><td>No</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://aitrovex.com/submit">AITroveX</a></td><td>Yes*</td><td nowrap>2026-12-03</td></tr>
@@ -942,6 +952,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://www.hot100.ai/submit">Hot100</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://www.howtobuysaas.com/">How to Buy SaaS</a></td><td>Unknown</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://hrefgo.com/pricing">Hrefgo</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://huntifyai.com/submit">HuntifyAI</a></td><td>No</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://idanhe.com/submit/">idanhe.com</a></td><td>Yes</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://tally.so/r/w2poXD">Inc42</a></td><td>Yes*</td><td nowrap>2026-09-26</td></tr>
   <tr><td><a href="https://indapp.io/en/submit-app/">IndApp</a></td><td>Yes*</td><td nowrap>2026-12-15</td></tr>
@@ -1166,6 +1177,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://whattheai.tech/submit">WhatTheAI</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://woy.ai/submit">Woy.ai</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://wtai.cc/">WTAI Navigation</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
+  <tr><td><a href="https://yizhan.club/submit">Yizhan</a></td><td>Yes</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://yourstory.com/companies">YourStory</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://youtools.ai/submit-tool">YouTools.ai</a></td><td>Yes*</td><td nowrap>2026-12-08</td></tr>
   <tr><td><a href="https://zplatform.ai/submit-ai-tool/">zPlatform.ai</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
@@ -1247,6 +1259,7 @@ Dead sites, broken forms, and communities closed to promotion, so you can skip t
   <tr><td><a href="https://aitoolspin.com/">AI Tools Pin</a></td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://www.aitoppicks.com/">AI Top Picks</a></td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.aitoprank.com/">AI Top Rank</a></td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://www.ai-tab.cn/">ai-tab.cn</a></td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://aiapps.com/">AIApps.com</a></td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://aibesttop.com/submit">AIBestTop Tools</a></td><td nowrap>2026-10-24</td></tr>
   <tr><td><a href="https://www.aicyclopedia.com/">AICYCLOPEDIA</a></td><td nowrap>2026-10-08</td></tr>
