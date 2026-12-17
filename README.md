@@ -895,6 +895,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://toolsaiapp.com/submit-your-ai-tool/">Directory Tools AI</a></td><td>Yes*</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://www.dirjournal.com/free-submission">DirJournal</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://discoverthetools.com/submit-tool">Discover the Tools</a></td><td>Yes</td><td nowrap>2026-12-15</td></tr>
+  <tr><td><a href="https://dlecentral.com/submit">DleCentral</a></td><td>Yes*</td><td nowrap>2026-12-17</td></tr>
   <tr><td><a href="https://www.dodomrr.com/">DodoMRR</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://dokeyai.com/submit">Dokey AI</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://domore.ai/partners">DoMore</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
