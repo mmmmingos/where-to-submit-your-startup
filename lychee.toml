@@ -593,4 +593,20 @@ exclude = [
   # 2026-12-16: intentionally linked under Reported submission problems: the HTTPS certificate for www.ai-tab.cn expired on
   # 2026-01-26 (browsers refuse it) and ai-tab.cn without www times out. This does not mean the site is healthy.
   '^https?://(www\.)?ai-tab\.cn/',
+  # 2026-12-21: CI receives 429 from MCP Market and Landin Tools and 403 from eBool (weekly link check, 2026-12-14 and
+  # 2026-12-21), while all three submit pages load in a browser (checked 2026-12-21).
+  '^https?://(www\.)?mcpmarket\.com/',
+  '^https?://tools\.landin\.page/',
+  '^https?://(www\.)?ebool\.com/',
+  # 2026-12-21: intentionally linked under Reported submission problems (weekly link check, 2026-12-14 and 2026-12-21,
+  # confirmed in a browser on 2026-12-21): Bidrise.live answers Vercel's 503 DEPLOYMENT_PAUSED, InstantLaunch.xyz Vercel's
+  # 402 "deployment is temporarily paused", SpacerrApps and craked.dev Vercel's 404 DEPLOYMENT_NOT_FOUND, LaunchGP fails the
+  # TLS handshake, and NeonRev's Advertise page answers 404 (NeonRev v2 takes no product listings). This does not mean the
+  # sites are healthy.
+  '^https?://(www\.)?bidrise\.live/',
+  '^https?://(www\.)?instantlaunch\.xyz/',
+  '^https?://(www\.)?spacerrapps\.com/',
+  '^https?://(www\.)?craked\.dev/',
+  '^https?://(www\.)?launchgp\.io/',
+  '^https?://(www\.)?neonrev\.com/advertise/',
 ]
