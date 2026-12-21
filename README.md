@@ -1038,6 +1038,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://library.phygital.plus/tool-submission">Phygital+ AI Library</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://pickaitool.com/submit-listing/">Pick AI Tool</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://www.platformsdirectory.com/">PlatformsDirectory.com</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://playdlegames.com/submit">Play Dle Games</a></td><td>Yes*</td><td nowrap>2026-12-20</td></tr>
   <tr><td><a href="https://popularaitools.ai/submit-a-tool">PopularAiTools.ai</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.popwebtools.com/submit">PopWebTools</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
   <tr><td><a href="https://poweredbyai.app/submit-tool">PoweredByAI</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
