@@ -4,7 +4,7 @@
 
 An open-source library of places to submit your startup: the most up-to-date and most comprehensive list of its kind. Notes, prices, and requirements for every place are on [submitmystartup.com](https://submitmystartup.com/), where the planner filters the list, and in the skill, which your AI agent can ask.
 
-**1447 places** · 139 free · 717 free with a catch · 246 paid · 312 reported problems · last checked 16 Dec 2026
+**1451 places** · 139 free · 721 free with a catch · 246 paid · 312 reported problems · last checked 21 Dec 2026
 
 [![Planner](https://img.shields.io/badge/Planner-submitmystartup.com-2563eb)](https://submitmystartup.com/planner/) [![Skill](https://img.shields.io/badge/Skill-for_your_AI_agent-111827)](#skill) [![MCP](https://img.shields.io/badge/MCP-server_setup-7c3aed)](https://submitmystartup.com/mcp-server/)
 
@@ -454,6 +454,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://saasaur.com/submit">SaaSaur</a></td><td>Yes*</td><td nowrap>2026-11-22</td></tr>
   <tr><td><a href="https://saasboard.app/">SaaSBoard</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://saascity.io/saascity?submit=1">SaaSCity</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://saasearch.io/submit">SaaSearch</a></td><td>Yes*</td><td nowrap>2026-12-21</td></tr>
   <tr><td><a href="https://saasfame.com/submit">SaaSFame</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://saashammer.net/submit">SaaSHammer</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://saashelf.com/submit">SaaShelf</a></td><td>Yes</td><td nowrap>2026-12-03</td></tr>
@@ -565,6 +566,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://sumodir.com/submit">SumoDir</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://supalaun.ch/projects/submit">Supa Launch</a></td><td>Yes*</td><td nowrap>2026-12-08</td></tr>
   <tr><td><a href="https://www.superlaun.ch/">Super Launch</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
+  <tr><td><a href="https://super-launch.app/submit">Super-Launch.app</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://superbcrew.com/your-voice/">Superb Crew</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://superlaunchlist.com/submit">SuperLaunchList</a></td><td>Yes*</td><td nowrap>2026-10-14</td></tr>
   <tr><td><a href="https://swipetolaunch.com/submit">SwipeToLaunch</a></td><td>Yes*</td><td nowrap>2026-11-29</td></tr>
@@ -590,6 +592,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://toolatlas.io/submit/new">Tool Atlas</a></td><td>Yes*</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://toolfinder.com/submit">Tool Finder</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://tool-list.dev/">Tool List</a></td><td>Yes*</td><td nowrap>2026-11-29</td></tr>
+  <tr><td><a href="https://tool0.org/submit">Tool0</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://toolcurio.com/submit">Toolcurio</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://tooldirs.com/submit">ToolDirs</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://tooldisk.com/submit">ToolDisk</a></td><td>Yes*</td><td nowrap>2026-12-03</td></tr>
@@ -1098,6 +1101,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://www.superaitools.io/submit-a-tool">Super AI Tools</a></td><td>Yes</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://t0ai.com/submit">T0AI</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://tap4.ai/submit/">Tap4 AI</a></td><td>No</td><td nowrap>2026-10-06</td></tr>
+  <tr><td><a href="https://tap4ai.org/submit">Tap4 AI Tools Directory</a></td><td>Yes*</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://www.tapscape.com/submit-app-review/">Tapscape</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://techmap.me/">Tech Map</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://techboard.com.au/get-listed/">Techboard</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
