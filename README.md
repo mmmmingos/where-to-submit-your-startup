@@ -236,6 +236,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://goodtool.online/pricing">GoodTool Online</a></td><td>Yes*</td><td nowrap>2026-12-03</td></tr>
   <tr><td><a href="https://greenrocket.app/create">GreenRocket</a></td><td>Yes</td><td nowrap>2026-10-06</td></tr>
   <tr><td><a href="https://gust.com/">Gust</a></td><td>Yes*</td><td nowrap>2026-09-29</td></tr>
+  <tr><td><a href="https://hawkstartup.com/submit/">Hawk Startup</a></td><td>No</td><td nowrap>2026-12-21</td></tr>
   <tr><td><a href="https://hero.gallery/submit">Hero Gallery</a></td><td>Yes*</td><td nowrap>2026-12-15</td></tr>
   <tr><td><a href="https://www.hhlink.com/%E6%8F%90%E4%BA%A4%E6%96%B0%E7%BD%91%E7%AB%99">HHLink</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
   <tr><td><a href="https://highrankdirectory.com/submit.php">High Rank Directory</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
@@ -400,6 +401,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://peeklaunch.com/pricing">PeekLaunch</a></td><td>Yes*</td><td nowrap>2026-12-01</td></tr>
   <tr><td><a href="https://peerlist.io/launchpad">Peerlist Launchpad</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
   <tr><td><a href="https://peerpush.com/submit">PeerPush</a></td><td>Yes*</td><td nowrap>2026-11-22</td></tr>
+  <tr><td><a href="https://penguinstartup.com/submit">Penguin Startup</a></td><td>Yes*</td><td nowrap>2026-12-21</td></tr>
   <tr><td><a href="https://phyco.org/submit">Phyco</a></td><td>Yes</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://pitchwall.co/submit">Pitchwall</a></td><td>Yes*</td><td nowrap>2026-10-02</td></tr>
   <tr><td><a href="https://postyourbuildideas.com/launch">Post Your Build Ideas: Launches today</a></td><td>Yes*</td><td nowrap>2026-12-09</td></tr>
@@ -724,6 +726,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://www.aipulse.fyi/submit">AI Pulse</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://ai-saas.org/projects/submit">AI SaaS</a></td><td>Yes*</td><td nowrap>2026-12-15</td></tr>
   <tr><td><a href="https://ai-search.io/submit">AI Search</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
+  <tr><td><a href="https://aiservicesindex.com/submit">AI Services Index</a></td><td>Yes*</td><td nowrap>2026-12-21</td></tr>
   <tr><td><a href="https://aistack.to/tools">AI Stack</a></td><td>Yes*</td><td nowrap>2026-11-30</td></tr>
   <tr><td><a href="https://www.aitechsuite.com/submit">AI Tech Suite</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://aitogrow.com/">AI to Grow</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
