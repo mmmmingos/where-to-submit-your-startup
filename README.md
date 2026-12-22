@@ -698,6 +698,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://agentsindex.ai/submit">AgentsIndex</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://agentwise.org/submit">AgentWise</a></td><td>Yes*</td><td nowrap>2026-12-03</td></tr>
   <tr><td><a href="https://agentwork.tools/submit">AgentWork.Tools</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://aiagencysearch.com/submit">AI Agency Search</a></td><td>Yes*</td><td nowrap>2026-12-22</td></tr>
   <tr><td><a href="https://aiagentehub.com/submit">AI Agent Hub</a></td><td>Yes*</td><td nowrap>2026-12-22</td></tr>
   <tr><td><a href="https://aiagentstore.ai/new-agent">AI Agent Store</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://aiagentsdirectory.com/submit-agent">AI Agents Directory</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
