@@ -613,4 +613,8 @@ exclude = [
   # pages loaded in a browser on 2026-12-23.
   '^https?://(www\.)?saasadviser\.co/',
   '^https?://(www\.)?myaiexp\.com/',
+  # 2026-12-23: CI receives 403 from Vinggle and AIToolsDirectory.si (pull request link check, PR #300), while both
+  # submit pages loaded in a browser on 2026-12-23.
+  '^https?://(www\.)?vinggle\.com/',
+  '^https?://(www\.)?aitoolsdirectory\.si/',
 ]
