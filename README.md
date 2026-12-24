@@ -331,6 +331,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://launchpaddock.com/submit">LaunchPaddock</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://launchpadly.co/submit">Launchpadly</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.launchpanda.dev/">LaunchPanda</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://launchpigeon.com/submit">LaunchPigeon</a></td><td>Yes*</td><td nowrap>2026-12-23</td></tr>
   <tr><td><a href="https://launchranked.com/launch">LaunchRanked</a></td><td>Yes*</td><td nowrap>2026-11-28</td></tr>
   <tr><td><a href="https://launchrove.com/">LaunchRove</a></td><td>Yes*</td><td nowrap>2026-11-29</td></tr>
   <tr><td><a href="https://www.launchscaler.com/">LaunchScaler</a></td><td>Yes*</td><td nowrap>2026-12-12</td></tr>
