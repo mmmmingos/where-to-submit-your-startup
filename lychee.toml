@@ -617,4 +617,14 @@ exclude = [
   # submit pages loaded in a browser on 2026-12-23.
   '^https?://(www\.)?vinggle\.com/',
   '^https?://(www\.)?aitoolsdirectory\.si/',
+  # 2026-12-24: intentionally linked under Reported submission problems (confirmed in a browser on 2026-12-24): AI Kaptan,
+  # AllAIToolList and UseMyAI answer Vercel's 402 "This deployment is temporarily paused". This does not mean the sites
+  # are healthy.
+  '^https?://(www\.)?aikaptan\.com/',
+  '^https?://(www\.)?allaitoollist\.com/',
+  '^https?://(www\.)?usemyai\.pro/',
+  # 2026-12-24: CI receives 429 from MakerHunt Space and Zivvi (pull request link check, PR #304), while both submit
+  # pages loaded in a browser on 2026-12-24.
+  '^https?://(www\.)?makerhunt\.space/',
+  '^https?://(www\.)?zivvi\.app/',
 ]
