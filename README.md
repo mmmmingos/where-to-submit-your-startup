@@ -1150,6 +1150,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://saaslist.com/">SaasList</a></td><td>Unknown</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://saastore.ai/signup/seller">SaaStore</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.saasworthy.com/">SaaSworthy</a></td><td>Unknown</td><td nowrap>2026-10-08</td></tr>
+  <tr><td><a href="https://scratchdb.com/submit/">ScratchDB</a></td><td>Yes*</td><td nowrap>2026-12-25</td></tr>
   <tr><td><a href="https://www.scriptbyai.com/submit-resources/">ScriptByAI</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://seeaifirst.com/">See AI First</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.seewhatnewai.com/submit">See What New AI</a></td><td>Yes*</td><td nowrap>2026-12-09</td></tr>
