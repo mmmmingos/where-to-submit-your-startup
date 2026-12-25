@@ -1282,6 +1282,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://yizhan.club/submit">Yizhan</a></td><td>Yes</td><td nowrap>2026-12-21</td></tr>
   <tr><td><a href="https://yourstory.com/companies">YourStory</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://youtools.ai/submit-tool">YouTools.ai</a></td><td>Yes*</td><td nowrap>2026-12-08</td></tr>
+  <tr><td><a href="https://zoneia.fr/soumettre">ZoneIA</a></td><td>Yes*</td><td nowrap>2026-12-25</td></tr>
   <tr><td><a href="https://zplatform.ai/submit-ai-tool/">zPlatform.ai</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
 </tbody>
 </table>
