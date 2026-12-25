@@ -237,6 +237,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://link.fountn.design/submit">Fountn</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://freeinstead.app/submit/">Free Instead</a></td><td>Yes</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://freestartupdirectories.com/submit-tool">Free Startup Directories</a></td><td>Yes</td><td nowrap>2026-11-24</td></tr>
+  <tr><td><a href="https://freshtoolslist.com/submit/">Fresh Tools List</a></td><td>Yes</td><td nowrap>2026-12-25</td></tr>
   <tr><td><a href="https://frogdr.com/pricing">FrogDR</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://ftify.com/submit">Ftify</a></td><td>Yes*</td><td nowrap>2026-12-24</td></tr>
   <tr><td><a href="https://fwfw.app/submit">FWFW</a></td><td>Yes*</td><td nowrap>2026-12-25</td></tr>
