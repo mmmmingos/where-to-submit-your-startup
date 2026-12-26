@@ -627,4 +627,7 @@ exclude = [
   # pages loaded in a browser on 2026-12-24.
   '^https?://(www\.)?makerhunt\.space/',
   '^https?://(www\.)?zivvi\.app/',
+  # 2026-12-25: Cloudflare challenges automated requests from outside French-speaking countries, so CI receives 403.
+  # The submission page opens in a normal browser.
+  '^https://zoneia\.fr/soumettre$',
 ]
