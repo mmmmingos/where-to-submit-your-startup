@@ -630,4 +630,11 @@ exclude = [
   # 2026-12-25: Cloudflare challenges automated requests from outside French-speaking countries, so CI receives 403.
   # The submission page opens in a normal browser.
   '^https://zoneia\.fr/soumettre$',
+  # 2026-12-27: Noizz answers plain HTTP clients with 403 or 429, while its launch page loaded in a browser on 2026-12-27.
+  '^https?://(www\.)?noizz\.io/',
+  # 2026-12-27: intentionally linked under Reported submission problems (confirmed in a browser on 2026-12-27): AI Best
+  # Tools answers Vercel's 402 "This deployment is temporarily paused" and AI Suggests Replit's 404 "This app isn't live
+  # yet". This does not mean the sites are healthy.
+  '^https?://(www\.)?aibesttools\.org/',
+  '^https?://(www\.)?aisuggests\.ai/',
 ]
