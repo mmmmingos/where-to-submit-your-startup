@@ -1217,6 +1217,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://thetoolify.dev/">TheToolify</a></td><td>No</td><td nowrap>2026-12-24</td></tr>
   <tr><td><a href="https://thetoolsverse.com/submit-tool">TheToolsVerse</a></td><td>Yes*</td><td nowrap>2026-12-24</td></tr>
   <tr><td><a href="https://thingtesting.com/submit-brand">Thingtesting</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
+  <tr><td><a href="https://tiorai.com/submit/">TiorAI</a></td><td>Yes*</td><td nowrap>2026-12-25</td></tr>
   <tr><td><a href="https://www.tipseason.com/ai-tools/submit-free">TipSeason</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.toolai.io/submit/tool">Tool AI</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://tooldirectory.ai/submit-tool">Tool Directory</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
