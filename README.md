@@ -467,7 +467,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.rankanything.online/">Rank Anything</a></td><td>Yes*</td><td nowrap>2026-12-07</td></tr>
   <tr><td><a href="https://rankcert.com/home/products/new">RankCert</a></td><td>Yes*</td><td nowrap>2026-11-20</td></tr>
   <tr><td><a href="https://rankdirs.com/">RankDirs</a></td><td>Yes</td><td nowrap>2026-12-07</td></tr>
-  <tr><td><a href="https://rankinpublic.xyz/launch">RankInPublic.xyz</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
+  <tr><td><a href="https://rankinpublic.xyz/agents">RankInPublic.xyz</a></td><td>Yes</td><td nowrap>2026-12-27</td></tr>
   <tr><td><a href="https://www.realrank.lol/submit">RealRank</a></td><td>Yes</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://recent.design/">Recent</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://resource.fyi/">Resource.fyi</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
