@@ -99,6 +99,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://awesomeindie.com/submit">Awesome Indie</a></td><td>Yes*</td><td nowrap>2026-09-25</td></tr>
   <tr><td><a href="https://www.awwwards.com/submit/">Awwwards</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://azn8.com/submit">AZN8</a></td><td>Yes</td><td nowrap>2026-12-09</td></tr>
+  <tr><td><a href="https://banana.dog/submit.html">Banana.dog</a></td><td>Yes</td><td nowrap>2026-12-27</td></tr>
   <tr><td><a href="https://www.bestcss.in/freesubmit">Best CSS</a></td><td>Yes</td><td nowrap>2026-10-26</td></tr>
   <tr><td><a href="https://bestdirectories.org/submit">Best Directories</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://bestsites.si/en/submit">BestSites</a></td><td>Yes*</td><td nowrap>2026-11-30</td></tr>
