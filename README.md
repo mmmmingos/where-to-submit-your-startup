@@ -547,6 +547,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.siteinspire.com/">Siteinspire</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.sitelike.org/">SiteLike</a></td><td>Yes*</td><td nowrap>2026-10-04</td></tr>
   <tr><td><a href="https://sitesee.co/">SiteSee</a></td><td>Yes*</td><td nowrap>2026-12-09</td></tr>
+  <tr><td><a href="https://skiptherest.com/for-makers">Skip The Rest</a></td><td>Yes*</td><td nowrap>2026-12-27</td></tr>
   <tr><td><a href="https://skylaun.ch/">Sky Launch</a></td><td>Yes*</td><td nowrap>2026-11-27</td></tr>
   <tr><td><a href="https://sourceforge.net/software/vendors/new?site_change=sf&origin=sd">Slashdot</a></td><td>Yes*</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://slocco.com/">Slocco</a></td><td>Yes</td><td nowrap>2026-12-24</td></tr>
