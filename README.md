@@ -1059,6 +1059,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://hau.xyz/submit">Hau AI</a></td><td>Yes</td><td nowrap>2026-12-28</td></tr>
   <tr><td><a href="https://hdrobots.com/submit-ai-tool">HD Robots</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://heresmyai.com/tools/submit">Here's My AI</a></td><td>Yes*</td><td nowrap>2026-11-27</td></tr>
+  <tr><td><a href="https://herfound.com/launch">HerFound</a></td><td>Yes*</td><td nowrap>2026-12-28</td></tr>
   <tr><td><a href="https://www.hiaitools.com/submit">Hi AI Tools</a></td><td>Yes*</td><td nowrap>2026-12-09</td></tr>
   <tr><td><a href="https://www.hiproducty.com/submit">HiProducty</a></td><td>Yes*</td><td nowrap>2026-12-28</td></tr>
   <tr><td><a href="https://hokai.io/business/vendors">HokAI</a></td><td>Yes*</td><td nowrap>2026-10-24</td></tr>
