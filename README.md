@@ -296,6 +296,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://inuidea.com/hunt/submit">Inuidea Hunt</a></td><td>Yes</td><td nowrap>2026-12-12</td></tr>
   <tr><td><a href="https://inventlist.com/submit">Invent List</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://www.itslaunchday.com/submit-product">It's LaunchDay</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
+  <tr><td><a href="https://itjustclicked.com/get-listed">itjustclicked</a></td><td>Yes*</td><td nowrap>2026-12-29</td></tr>
   <tr><td><a href="https://www.jasminedirectory.com/">Jasmine Directory</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://www.jayde.com/submit.html">Jayde</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
   <tr><td><a href="https://www.joinly.xyz/submit-startup">Joinly</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
@@ -369,6 +370,7 @@ Directories, launch sites, company profiles, review sites, and submission servic
   <tr><td><a href="https://www.linkvertex.com/submit-a-link/">LinkVertex</a></td><td>No</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://www.listbulb.com/submit">ListBulb</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://listedstartups.com/submit">Listed Startups</a></td><td>Yes</td><td nowrap>2026-12-22</td></tr>
+  <tr><td><a href="https://www.lister.ai/companies">Lister</a></td><td>Yes*</td><td nowrap>2026-12-29</td></tr>
   <tr><td><a href="https://listicle.fulinlabs.com/submit">Listicle</a></td><td>Yes</td><td nowrap>2026-12-16</td></tr>
   <tr><td><a href="https://listmaro.com/submit">Listmaro</a></td><td>Yes*</td><td nowrap>2026-12-21</td></tr>
   <tr><td><a href="https://listpitch.com/submit">ListPitch</a></td><td>Yes*</td><td nowrap>2026-12-06</td></tr>
@@ -738,6 +740,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://www.2345ai.com/contribute">2345AI.com</a></td><td>Yes*</td><td nowrap>2026-12-22</td></tr>
   <tr><td><a href="https://www.360quadrants.com/">360Quadrants</a></td><td>Unknown</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://www.addaidirectory.com/">Add AI Directory</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
+  <tr><td><a href="https://aiagentindex.com/get-listed/">Agent Index</a></td><td>Yes*</td><td nowrap>2026-12-29</td></tr>
   <tr><td><a href="https://www.agenthunter.io/submit">AgentHunter</a></td><td>Yes*</td><td nowrap>2026-10-07</td></tr>
   <tr><td><a href="https://agentlaunch.tools/submit">AgentLaunch</a></td><td>Yes*</td><td nowrap>2026-12-02</td></tr>
   <tr><td><a href="https://agentlocker.ai/agent/submit">AgentLocker</a></td><td>Yes*</td><td nowrap>2026-11-06</td></tr>
