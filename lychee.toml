@@ -637,4 +637,18 @@ exclude = [
   # yet". This does not mean the sites are healthy.
   '^https?://(www\.)?aibesttools\.org/',
   '^https?://(www\.)?aisuggests\.ai/',
+  # 2026-12-29: intentionally linked under Reported submission problems (failed the weekly check two weeks running, issue
+  # #197, and confirmed in a browser on 2026-12-29): AI Zones refuses connections, LaunchKoala no longer resolves,
+  # ProofStories answers Vercel's 402 "This deployment is temporarily paused", IndieMap Vercel's 503 DEPLOYMENT_PAUSED,
+  # and No Code Founders Vercel's 404 DEPLOYMENT_NOT_FOUND. This does not mean the sites are healthy.
+  '^https?://(www\.)?aizones\.io/',
+  '^https?://(www\.)?launchkoala\.com/',
+  '^https?://(www\.)?proofstories\.io/',
+  '^https?://(www\.)?indiemap\.world/',
+  '^https?://(www\.)?nocodefounders\.com/',
+  # 2026-12-29: CI receives 403 from Devpost, IndiHunt and SaaSworthy (weekly link check, two weeks running, issue #197),
+  # while all three pages loaded in a browser on 2026-12-29.
+  '^https?://(www\.)?devpost\.com/',
+  '^https?://(www\.)?indihunt\.in/',
+  '^https?://(www\.)?saasworthy\.com/',
 ]
