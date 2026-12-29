@@ -651,4 +651,12 @@ exclude = [
   '^https?://(www\.)?devpost\.com/',
   '^https?://(www\.)?indihunt\.in/',
   '^https?://(www\.)?saasworthy\.com/',
+  # 2026-12-30: ToolSeekr's host (Vercel) answers plain HTTP clients with 429 and a security checkpoint, while its
+  # submit page loaded in a browser on 2026-12-30.
+  '^https?://(www\.)?toolseekr\.com/',
+  # 2026-12-30: intentionally linked under Reported submission problems (confirmed in a browser on 2026-12-30):
+  # qngsvipai.com answers Vercel's 402 "This deployment is temporarily paused" and Visalytica Vercel's 404
+  # DEPLOYMENT_NOT_FOUND. This does not mean the sites are healthy.
+  '^https?://(www\.)?qngsvipai\.com/',
+  '^https?://(www\.)?visalytica\.com/',
 ]
