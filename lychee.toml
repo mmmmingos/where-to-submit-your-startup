@@ -659,4 +659,12 @@ exclude = [
   # DEPLOYMENT_NOT_FOUND. This does not mean the sites are healthy.
   '^https?://(www\.)?qngsvipai\.com/',
   '^https?://(www\.)?visalytica\.com/',
+  # 2026-12-31: intentionally linked under Reported submission problems (confirmed in a browser on 2026-12-24 and
+  # 2026-12-31): ToolPlateAI answers 504 Gateway Time-out. This does not mean the site is healthy.
+  '^https?://(www\.)?toolplateai\.io/',
+  # 2026-12-31: Efficient App answers plain HTTP clients with 429, while its pages loaded in a browser on 2026-12-31.
+  '^https?://(www\.)?efficient\.app/',
+  # 2026-12-31: CI receives 403 from Dense Discovery (pull request link check, PR #340), while its contact page loaded in
+  # a browser on 2026-12-31.
+  '^https?://(www\.)?densediscovery\.com/',
 ]
