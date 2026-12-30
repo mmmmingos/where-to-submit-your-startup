@@ -664,4 +664,7 @@ exclude = [
   '^https?://(www\.)?toolplateai\.io/',
   # 2026-12-31: Efficient App answers plain HTTP clients with 429, while its pages loaded in a browser on 2026-12-31.
   '^https?://(www\.)?efficient\.app/',
+  # 2026-12-31: CI receives 403 from Dense Discovery (pull request link check, PR #340), while its contact page loaded in
+  # a browser on 2026-12-31.
+  '^https?://(www\.)?densediscovery\.com/',
 ]
