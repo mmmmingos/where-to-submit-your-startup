@@ -977,6 +977,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://botw.org/claim-listing/">Best of the Web</a></td><td>Unknown</td><td nowrap>2026-11-23</td></tr>
   <tr><td><a href="https://bestwebdesigntools.com/submit">Best Web Design Tools</a></td><td>Yes*</td><td nowrap>2026-10-25</td></tr>
   <tr><td><a href="https://best-ai.org/submit-tool">Best-AI.org</a></td><td>Yes*</td><td nowrap>2026-10-06</td></tr>
+  <tr><td><a href="https://www.affililist.com/submit">AffiliList</a></td><td>Yes*</td><td nowrap>2027-01-01</td></tr>
   <tr><td><a href="https://bestaffiliateprograms.cc/list-your-program">BestAffiliatePrograms.cc</a></td><td>Yes*</td><td nowrap>2026-12-28</td></tr>
   <tr><td><a href="https://bestaiagents.org/submit/">bestaiagents.org</a></td><td>Yes*</td><td nowrap>2026-12-14</td></tr>
   <tr><td><a href="https://bestaito.com/submit-a-ai-tool/">BestAITo</a></td><td>No</td><td nowrap>2026-11-06</td></tr>
