@@ -1064,6 +1064,7 @@ Places limited to a region, an audience, or a kind of product such as AI. The ga
   <tr><td><a href="https://easywithai.com/submit-tool/">Easy With AI</a></td><td>No</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://effecthub.net/submit">EffectHub</a></td><td>Yes*</td><td nowrap>2026-10-15</td></tr>
   <tr><td><a href="https://eliteai.tools/tool/submit-new-tool?tab=launch">EliteAI Tools</a></td><td>No</td><td nowrap>2026-10-07</td></tr>
+  <tr><td><a href="https://estreou.com/enviar">Estreou</a></td><td>Yes*</td><td nowrap>2027-01-02</td></tr>
   <tr><td><a href="https://etooly.eu/">etooly.eu</a></td><td>Yes</td><td nowrap>2026-12-09</td></tr>
   <tr><td><a href="https://www.eu-startups.com/directory/">EU-Startups</a></td><td>Yes*</td><td nowrap>2026-10-08</td></tr>
   <tr><td><a href="https://europeanaitools.com/submit-ai-tool/">European AI Tools</a></td><td>No</td><td nowrap>2026-12-02</td></tr>
