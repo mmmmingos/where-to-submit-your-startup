@@ -667,4 +667,7 @@ exclude = [
   # 2026-12-31: CI receives 403 from Dense Discovery (pull request link check, PR #340), while its contact page loaded in
   # a browser on 2026-12-31.
   '^https?://(www\.)?densediscovery\.com/',
+  # 2027-01-01: intentionally linked under Reported submission problems (confirmed in a browser on 2027-01-01):
+  # nosignuptools.com answers Vercel's 402 "This deployment is temporarily paused". This does not mean the site is healthy.
+  '^https?://(www\.)?nosignuptools\.com/',
 ]
